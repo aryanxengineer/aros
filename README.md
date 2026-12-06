@@ -1,2 +1,24 @@
-# aros
-A futuristic AI-powered portfolio where visitors interact with an intelligent agent through voice, chat, and command-based navigation to explore projects, skills, and learning journey.
+🚀 AROS (ARYAN OPERATING SYSTEM)
+
+An AI-powered futuristic portfolio experience.
+
+Features:
+- AI Portfolio Assistant
+- Voice Commands
+- Voice Responses
+- Command-Based Navigation
+- Intelligent Project Explorer
+- Resume Assistant
+- Recruiter Mode
+- Contact System
+
+Tech Stack:
+- React
+- TypeScript
+- TailwindCSS
+- Framer Motion
+- Gemini/OpenAI
+- Supabase
+
+Status:
+Development Started
